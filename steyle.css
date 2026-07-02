@@ -1,0 +1,41 @@
+body{
+  background-color: darkslategray;
+}
+.a{
+  background-color: black;
+  height: 600px;
+  width: 1000px;
+  margin: auto;
+  margin-top: 100px;
+  border: 10px solid red;
+}
+.b{
+  height: 250px;
+  width: 800px;
+  margin: auto;
+  background-color: aquamarine;
+  margin-top: 30px;
+}
+.c{
+   height: 250px;
+  width: 800px;
+  margin: auto;
+  background-color: aquamarine;
+  margin-top: 30px;
+}
+h1{
+  text-align: center;
+  color: #ede6e6;
+}
+.e{
+  font-size: 25px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 50px;
+}
+div{
+  width: 300px;
+  height: 50px;
+  background-color: black;
+  margin: auto;
+}
